@@ -1,0 +1,16 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MediCare app">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg2)"/>
+  <rect x="370" y="70" width="460" height="660" rx="46" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.28)"/>
+  <rect x="430" y="160" width="340" height="110" rx="16" fill="rgba(255,255,255,0.16)"/>
+  <rect x="430" y="300" width="340" height="220" rx="16" fill="rgba(255,255,255,0.12)"/>
+  <circle cx="500" cy="410" r="42" fill="#34d399"/>
+  <rect x="560" y="378" width="150" height="22" rx="11" fill="rgba(255,255,255,0.7)"/>
+  <rect x="560" y="414" width="110" height="16" rx="8" fill="rgba(255,255,255,0.45)"/>
+  <rect x="430" y="550" width="160" height="40" rx="20" fill="rgba(52,211,153,0.8)"/>
+</svg>
